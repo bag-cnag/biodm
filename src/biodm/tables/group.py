@@ -22,7 +22,7 @@ class Group(Base):
     users: Mapped[List["User"]] = relationship(
         secondary=asso_user_group,
         back_populates="groups",
-        lazy="joined"
+        lazy="selectin"
         # init=False,
     )
 
